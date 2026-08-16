@@ -1,4 +1,4 @@
-# Chat Separator
+# MCCI Chat Separator
 
 A client-only Fabric mod for Minecraft 26.1.2 that separates server chat into
 All, Trade, Rooms, PM, Local, Party, and Plobby tabs without changing outgoing chat.
